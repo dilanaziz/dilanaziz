@@ -4,8 +4,8 @@
 * 👨🏻‍💻 I am a Full Stack Software Engineer, specialising in building Mobile Apps! 
 * 📧 I work at Bloomberg on the Mobile MSG team, delivering emails to our users via the Bloomberg Professional App. 
 * 🎓 I graduated from the Univesity of Warwick (MEng, Computer Science, 2022). 
-* ⏱️ In my free time, I'm learning Turkish and Spanish, preparing for a half marathon (September 2026) and working on my calisthenics! 
-* 🌱 I love to learn about people, psychology, health and design. 
+* ⏱️ In my free time, I'm learning Turkish and Spanish, preparing for my next half marathon, building new things and working on my calisthenics! 
+* 🌱 I love to learn about engineering, people, psychology, health and design. 
 * 🧠 I'm relentlessly optimistic in everything I do. 
 
 ### Languages
